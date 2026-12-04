@@ -1,0 +1,6 @@
+Set-Location 'C:\Users\clement\OneDrive\Desktop\Word Count in a Large Text File'
+
+$python = 'C:\Users\clement\AppData\Local\Python\pythoncore-3.15-64\python.exe'
+$mpi = 'C:\Program Files\Microsoft MPI\Bin\mpiexec.exe'
+
+& $mpi -n 4 $python .\src\mpi_wordcount.py --input .\runs\sample.txt --output .\runs\counts.tsv --top-n 10
